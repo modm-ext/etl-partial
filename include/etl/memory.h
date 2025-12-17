@@ -2687,9 +2687,20 @@ namespace etl
     ETL_ASSERT(is_aligned<TObject>(p), ETL_ERROR(alignment_error));
 #endif
 
-    TObject& v = *reinterpret_cast<TObject*>(p);
+    return *reinterpret_cast<TObject*>(p);
+  }
 
-    return v;
+  //*****************************************************************************
+  /// Get the container at const 'p'.
+  //*****************************************************************************
+  template <typename TObject>
+  const TObject& get_object_at(const void* p)
+  {
+#if ETL_IS_DEBUG_BUILD
+    ETL_ASSERT(is_aligned<TObject>(p), ETL_ERROR(alignment_error));
+#endif
+
+    return *reinterpret_cast<const TObject*>(p);
   }
 
   //*****************************************************************************
