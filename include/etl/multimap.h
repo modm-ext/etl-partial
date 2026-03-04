@@ -2181,7 +2181,7 @@ namespace etl
           else
           {
             // Update the direction to the replace node
-            node->dir = node->children[(uint_least8_t) kLeft] ? (uint_least8_t) kLeft : (uint_least8_t) kRight;
+            node->dir = 1 - found->dir;
           }
         } // while(node)
 
