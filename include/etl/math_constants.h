@@ -79,11 +79,11 @@ namespace etl
 
     template <typename T>
     ETL_CONSTANT double math_helper<T>::golden_ratio;
-  }
+  } // namespace private_math_constants
 
   struct math : public private_math_constants::math_helper<>
   {
   };
-}
+} // namespace etl
 
 #endif

@@ -61,7 +61,7 @@ namespace etl
     /// \param begin Start of the range.
     /// \param end   End of the range.
     //*************************************************************************
-    template<typename TIterator>
+    template <typename TIterator>
     crc16_buypass_t(TIterator begin, const TIterator end)
     {
       this->reset();
@@ -74,5 +74,5 @@ namespace etl
   typedef etl::crc16_buypass_t<16U>  crc16_buypass_t16;
   typedef etl::crc16_buypass_t<4U>   crc16_buypass_t4;
   typedef crc16_buypass_t256         crc16_buypass;
-}
+} // namespace etl
 #endif

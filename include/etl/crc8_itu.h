@@ -61,7 +61,7 @@ namespace etl
     /// \param begin Start of the range.
     /// \param end   End of the range.
     //*************************************************************************
-    template<typename TIterator>
+    template <typename TIterator>
     crc8_itu_t(TIterator begin, const TIterator end)
     {
       this->reset();
@@ -74,6 +74,6 @@ namespace etl
   typedef etl::crc8_itu_t<16U>  crc8_itu_t16;
   typedef etl::crc8_itu_t<4U>   crc8_itu_t4;
   typedef crc8_itu_t256         crc8_itu;
-}
+} // namespace etl
 
 #endif

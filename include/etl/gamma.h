@@ -61,7 +61,7 @@ namespace etl
     /// operator ()
     /// Get the gamma.
     //*********************************
-    TInput operator ()(TInput value) const
+    TInput operator()(TInput value) const
     {
       // Calculate intermediate result because rounding + optimization
       // lead to wrong values when returning directly (test on i386)
@@ -97,7 +97,7 @@ namespace etl
     /// operator ()
     /// Get the gamma.
     //*********************************
-    TInput operator ()(TInput value) const
+    TInput operator()(TInput value) const
     {
       // Calculate intermediate result because rounding + optimization
       // lead to wrong values when returning directly (test on i386)
@@ -110,6 +110,6 @@ namespace etl
     const double gamma;
     const double maximum;
   };
-}
+} // namespace etl
 
 #endif
